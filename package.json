@@ -1,0 +1,14 @@
+{
+  "name": "bharat-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bharat AI, my own private assistant",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.45.0" },
+  "cloudflare": {
+    "bindings": {
+      "AI": { "description": "Runs the AI models" },
+      "DB": { "description": "Keeps your chats, pictures and memories. Choose Create new." }
+    }
+  }
+}
